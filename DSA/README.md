@@ -85,16 +85,26 @@ DSA/
 │   ├── Sol 07.py           # Rotate Linked List Right by k Places (Circular link & break)
 │   └── Weekly coding challenge - 8 B16__1778568272-67c994ac8862f33c4e764a16.pdf
 │
-└── Assignment 09/          # Web Scraping, Dynamic Programming, Recursion & Trees
-    ├── Sol_01.py           # Scrape all heading tags (h1-h6) from Wikipedia (Requests + BeautifulSoup)
-    ├── Sol_02.py           # Scrape IMDb storyline & top 3 reviews (Selenium + BeautifulSoup)
-    ├── Sol_03.py           # Extract hyperlinks & URLs into a DataFrame (BeautifulSoup + Pandas)
-    ├── Sol_04.py           # Extract Screener.in stock table & export to CSV (pandas.read_html)
-    ├── Sol_05.py           # Climbing Stairs (O(n) time, O(1) space iterative DP)
-    ├── Sol_06.py           # Print all strings of length k from a character set (Recursive backtracking)
-    ├── Sol_07.py           # Root-to-Leaf Path Sum in Binary Tree (Recursive DFS)
-    ├── stocks.csv          # Exported stock table from Sol_04.py
-    └── Weekly Code 9 - B16__1779367733-67c994ac8862f33c4e764a16.pdf
+├── Assignment 09/          # Web Scraping, Dynamic Programming, Recursion & Trees
+│   ├── Sol_01.py           # Scrape all heading tags (h1-h6) from Wikipedia (Requests + BeautifulSoup)
+│   ├── Sol_02.py           # Scrape IMDb storyline & top 3 reviews (Selenium + BeautifulSoup)
+│   ├── Sol_03.py           # Extract hyperlinks & URLs into a DataFrame (BeautifulSoup + Pandas)
+│   ├── Sol_04.py           # Extract Screener.in stock table & export to CSV (pandas.read_html)
+│   ├── Sol_05.py           # Climbing Stairs (O(n) time, O(1) space iterative DP)
+│   ├── Sol_06.py           # Print all strings of length k from a character set (Recursive backtracking)
+│   ├── Sol_07.py           # Root-to-Leaf Path Sum in Binary Tree (Recursive DFS)
+│   ├── stocks.csv          # Exported stock table from Sol_04.py
+│   └── Weekly Code 9 - B16__1779367733-67c994ac8862f33c4e764a16.pdf
+│
+└── Assignment 10/          # BSTs, Binary Trees, Sliding Window & Linked Lists
+    ├── Sol_01.py           # Unique Binary Search Trees (DP / Catalan number in O(n^2))
+    ├── Sol_02.py           # Unique Binary Search Trees II (Recursive BST generation)
+    ├── Sol_03.py           # Binary Tree Zigzag Level Order Traversal (BFS with deque)
+    ├── Sol_04.py           # Construct Binary Tree from Preorder & Inorder Traversal
+    ├── Sol_05.py           # Defuse the Bomb (Circular array k-neighbor sum)
+    ├── Sol_06.py           # Minimum Number of K Consecutive Bit Flips (Greedy XOR sliding window)
+    ├── Sol_07.py           # Rotate Linked List Left by k Places (Circular link & break)
+    └── Weekly Code 10 - B16__1780487896-67c994ac8862f33c4e764a16.pdf
 ```
 
 ---
@@ -161,6 +171,12 @@ DSA/
 - **Strings of Length $k$ (`Assignment 09/Sol_06.py`)**: Generates all possible strings of length $k$ from given characters via recursive backtracking.
 - **Root-to-Leaf Path Sum (`Assignment 09/Sol_07.py`)**: Traverses a binary tree with DFS to collect all root-to-leaf paths matching a target sum.
 
+### 13. BSTs, Tree Construction, Sliding Window & Linked Lists
+- **Unique BSTs (`Assignment 10/Sol_01.py`, `Sol_02.py`)**: Counts structurally unique BSTs via 1D DP (Catalan recurrence in $O(n^2)$) and recursively constructs all unique BSTs for $1 \dots n$.
+- **Tree Traversals & Reconstruction (`Assignment 10/Sol_03.py`, `Sol_04.py`)**: Performs BFS zigzag level-order traversal with `deque` and reconstructs a binary tree from preorder and inorder sequences using a hash map for $O(n)$ root splits.
+- **Circular Arrays & Bit Flips (`Assignment 10/Sol_05.py`, `Sol_06.py`)**: Computes circular $k$-neighbor sums for array decryption and finds the minimum $k$-consecutive bit flips using a greedy XOR sliding window in $O(n)$ time.
+- **Linked List Left Rotation (`Assignment 10/Sol_07.py`)**: Rotates a singly linked list left by $k$ places in $O(n)$ time and $O(1)$ space by forming and breaking a cycle.
+
 ---
 
 ## 🚀 How to Run
@@ -207,4 +223,9 @@ python "DSA/Assignment 08/Sol 07.py"
 python "DSA/Assignment 09/Sol_01.py"
 python "DSA/Assignment 09/Sol_05.py"
 python "DSA/Assignment 09/Sol_07.py"
+
+# Assignment 10
+python "DSA/Assignment 10/Sol_01.py"
+python "DSA/Assignment 10/Sol_04.py"
+python "DSA/Assignment 10/Sol_06.py"
 ```

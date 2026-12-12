@@ -56,6 +56,7 @@ SABUDH - 26/
 │   ├── Assignment 07/                              # Dynamic Programming, Hash Sets, Binary Search & BST
 │   ├── Assignment 08/                              # Binary Trees & Singly Linked Lists
 │   ├── Assignment 09/                              # Web Scraping, DP, Recursion & Trees
+│   ├── Assignment 10/                              # BSTs, Binary Trees, Sliding Window & Linked Lists
 │   └── README.md
 │
 ├── ML/                                             # Machine Learning & Applied Analytics
@@ -168,6 +169,9 @@ SABUDH - 26/
 - **Assignment 09 (Web Scraping, DP, Recursion & Trees)**:
   - Web scraping with `Requests`, `BeautifulSoup`, `Selenium`, and `Pandas`: Wikipedia headings (`Sol_01.py`), IMDb storyline & reviews (`Sol_02.py`), hyperlink extraction (`Sol_03.py`), and stock table CSV export (`Sol_04.py`).
   - Algorithmic problems: Climbing Stairs DP (`Sol_05.py`), $k$-length string generation (`Sol_06.py`), and binary tree root-to-leaf path sum (`Sol_07.py`).
+- **Assignment 10 (BSTs, Binary Trees, Sliding Window & Linked Lists)**:
+  - Unique BST counting & generation (`Sol_01.py`, `Sol_02.py`), zigzag level-order traversal (`Sol_03.py`), and tree reconstruction from preorder/inorder (`Sol_04.py`).
+  - Circular array decryption (`Sol_05.py`), greedy XOR $k$-bit flips (`Sol_06.py`), and left-rotating a linked list (`Sol_07.py`).
 
 👉 *Details in [`DSA/README.md`](DSA/README.md)*
 
