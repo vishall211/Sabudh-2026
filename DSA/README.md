@@ -75,15 +75,26 @@ DSA/
 │   ├── Sol 06.py           # Edit Distance (2D DP for insert, delete, replace operations)
 │   └── Coding challenge Week 7 - B16__1778157037-67c994ac8862f33c4e764a16.pdf
 │
-└── Assignment 08/          # Binary Trees & Singly Linked Lists
-    ├── Sol 01.py           # Maximum Depth of Binary Tree (Recursive DFS)
-    ├── Sol 02.py           # Identical Binary Trees (Recursive structure & value comparison)
-    ├── Sol 03.py           # Subtree with Given Sum (Post-order subtree sum check)
-    ├── Sol 04.py           # SumTree Validation (O(n) bottom-up subtree sum verification)
-    ├── Sol 05.py           # Insert Node Before Middle of Linked List (Fast & slow pointers)
-    ├── Sol 06.py           # Delete Last Occurrence in Linked List (Single-pass pointer tracking)
-    ├── Sol 07.py           # Rotate Linked List Right by k Places (Circular link & break)
-    └── Weekly coding challenge - 8 B16__1778568272-67c994ac8862f33c4e764a16.pdf
+├── Assignment 08/          # Binary Trees & Singly Linked Lists
+│   ├── Sol 01.py           # Maximum Depth of Binary Tree (Recursive DFS)
+│   ├── Sol 02.py           # Identical Binary Trees (Recursive structure & value comparison)
+│   ├── Sol 03.py           # Subtree with Given Sum (Post-order subtree sum check)
+│   ├── Sol 04.py           # SumTree Validation (O(n) bottom-up subtree sum verification)
+│   ├── Sol 05.py           # Insert Node Before Middle of Linked List (Fast & slow pointers)
+│   ├── Sol 06.py           # Delete Last Occurrence in Linked List (Single-pass pointer tracking)
+│   ├── Sol 07.py           # Rotate Linked List Right by k Places (Circular link & break)
+│   └── Weekly coding challenge - 8 B16__1778568272-67c994ac8862f33c4e764a16.pdf
+│
+└── Assignment 09/          # Web Scraping, Dynamic Programming, Recursion & Trees
+    ├── Sol_01.py           # Scrape all heading tags (h1-h6) from Wikipedia (Requests + BeautifulSoup)
+    ├── Sol_02.py           # Scrape IMDb storyline & top 3 reviews (Selenium + BeautifulSoup)
+    ├── Sol_03.py           # Extract hyperlinks & URLs into a DataFrame (BeautifulSoup + Pandas)
+    ├── Sol_04.py           # Extract Screener.in stock table & export to CSV (pandas.read_html)
+    ├── Sol_05.py           # Climbing Stairs (O(n) time, O(1) space iterative DP)
+    ├── Sol_06.py           # Print all strings of length k from a character set (Recursive backtracking)
+    ├── Sol_07.py           # Root-to-Leaf Path Sum in Binary Tree (Recursive DFS)
+    ├── stocks.csv          # Exported stock table from Sol_04.py
+    └── Weekly Code 9 - B16__1779367733-67c994ac8862f33c4e764a16.pdf
 ```
 
 ---
@@ -144,6 +155,12 @@ DSA/
 - **Subtree Sums & SumTree (`Assignment 08/Sol 03.py`, `Sol 04.py`)**: Uses bottom-up post-order traversal to detect subtrees matching a target sum and validate SumTree properties in a single $O(n)$ pass.
 - **Linked List Insertion, Deletion & Rotation (`Assignment 08/Sol 05.py`, `Sol 06.py`, `Sol 07.py`)**: Inserts a node before the middle via fast/slow pointers, deletes the last occurrence of a key in one pass, and rotates a list right by $k$ places by forming and breaking a cycle.
 
+### 12. Web Scraping, Recursion & Path Sum
+- **Web Scraping & Table Extraction (`Assignment 09/Sol_01.py` – `Sol_04.py`)**: Scrapes Wikipedia heading tags (`requests` + `BeautifulSoup`), IMDb storyline and top 3 reviews (`Selenium` + `BeautifulSoup`), page hyperlinks into a `pandas` DataFrame, and Screener.in stock tables exported to `stocks.csv` via `pd.read_html`.
+- **Climbing Stairs (`Assignment 09/Sol_05.py`)**: Counts distinct ways to climb $n$ stairs using space-optimized iterative DP in $O(n)$ time and $O(1)$ space.
+- **Strings of Length $k$ (`Assignment 09/Sol_06.py`)**: Generates all possible strings of length $k$ from given characters via recursive backtracking.
+- **Root-to-Leaf Path Sum (`Assignment 09/Sol_07.py`)**: Traverses a binary tree with DFS to collect all root-to-leaf paths matching a target sum.
+
 ---
 
 ## 🚀 How to Run
@@ -185,4 +202,9 @@ python "DSA/Assignment 07/Sol 06.py"
 python "DSA/Assignment 08/Sol 01.py"
 python "DSA/Assignment 08/Sol 04.py"
 python "DSA/Assignment 08/Sol 07.py"
+
+# Assignment 09
+python "DSA/Assignment 09/Sol_01.py"
+python "DSA/Assignment 09/Sol_05.py"
+python "DSA/Assignment 09/Sol_07.py"
 ```

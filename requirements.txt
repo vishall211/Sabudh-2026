@@ -23,6 +23,8 @@ gensim>=4.3.0
 # Web Scraping & HTTP Requests
 requests>=2.31.0
 beautifulsoup4>=4.12.0
+selenium>=4.15.0
+lxml>=4.9.0
 
 # Jupyter & Interactive Computing
 ipykernel>=6.29.0

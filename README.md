@@ -55,6 +55,7 @@ SABUDH - 26/
 │   ├── Assignment 06/                              # Linked Lists, Stack Simplification, Greedy & Intervals
 │   ├── Assignment 07/                              # Dynamic Programming, Hash Sets, Binary Search & BST
 │   ├── Assignment 08/                              # Binary Trees & Singly Linked Lists
+│   ├── Assignment 09/                              # Web Scraping, DP, Recursion & Trees
 │   └── README.md
 │
 ├── ML/                                             # Machine Learning & Applied Analytics
@@ -164,6 +165,9 @@ SABUDH - 26/
 - **Assignment 08 (Binary Trees & Singly Linked Lists)**:
   - Maximum depth (`Sol 01.py`), identical tree check (`Sol 02.py`), subtree target sum (`Sol 03.py`), and SumTree validation (`Sol 04.py`).
   - Linked list operations: insert before middle (`Sol 05.py`), delete last occurrence (`Sol 06.py`), and rotate right by $k$ places (`Sol 07.py`).
+- **Assignment 09 (Web Scraping, DP, Recursion & Trees)**:
+  - Web scraping with `Requests`, `BeautifulSoup`, `Selenium`, and `Pandas`: Wikipedia headings (`Sol_01.py`), IMDb storyline & reviews (`Sol_02.py`), hyperlink extraction (`Sol_03.py`), and stock table CSV export (`Sol_04.py`).
+  - Algorithmic problems: Climbing Stairs DP (`Sol_05.py`), $k$-length string generation (`Sol_06.py`), and binary tree root-to-leaf path sum (`Sol_07.py`).
 
 👉 *Details in [`DSA/README.md`](DSA/README.md)*
 
@@ -350,7 +354,7 @@ mysql -u root -p FinanceHub < "SQL/Final Coursework/Vishal Singh_FinanceHub_Assi
 | **Data Visualization** | Matplotlib, Seaborn, WordCloud |
 | **Machine Learning** | Scikit-Learn |
 | **Natural Language Processing (NLP)** | spaCy, Gensim |
-| **Web Scraping** | Requests, BeautifulSoup4 |
+| **Web Scraping** | Requests, BeautifulSoup4, Selenium, lxml |
 | **Interactive Computing** | Jupyter Notebook, IPython Kernel |
 | **Enterprise Platform** | Dataiku DSS |
 | **Version Control** | Git, GitHub |
