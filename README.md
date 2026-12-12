@@ -57,6 +57,7 @@ SABUDH - 26/
 │   ├── Assignment 08/                              # Binary Trees & Singly Linked Lists
 │   ├── Assignment 09/                              # Web Scraping, DP, Recursion & Trees
 │   ├── Assignment 10/                              # BSTs, Binary Trees, Sliding Window & Linked Lists
+│   ├── Assignment 11/                              # Graphs, Topological Sort, Multi-Source BFS & Trees
 │   └── README.md
 │
 ├── ML/                                             # Machine Learning & Applied Analytics
@@ -172,6 +173,9 @@ SABUDH - 26/
 - **Assignment 10 (BSTs, Binary Trees, Sliding Window & Linked Lists)**:
   - Unique BST counting & generation (`Sol_01.py`, `Sol_02.py`), zigzag level-order traversal (`Sol_03.py`), and tree reconstruction from preorder/inorder (`Sol_04.py`).
   - Circular array decryption (`Sol_05.py`), greedy XOR $k$-bit flips (`Sol_06.py`), and left-rotating a linked list (`Sol_07.py`).
+- **Assignment 11 (Graphs, Topological Sort, Multi-Source BFS & Trees)**:
+  - Graph cloning with DFS (`Sol_01.py`), Course Schedule via Kahn's topological sort (`Sol_02.py`), and zigzag level-order traversal (`Sol_03.py`).
+  - Multi-source BFS on grids: Pacific Atlantic Water Flow (`Sol_04.py`) and Rotting Oranges (`Sol_05.py`).
 
 👉 *Details in [`DSA/README.md`](DSA/README.md)*
 

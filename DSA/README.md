@@ -96,15 +96,23 @@ DSA/
 │   ├── stocks.csv          # Exported stock table from Sol_04.py
 │   └── Weekly Code 9 - B16__1779367733-67c994ac8862f33c4e764a16.pdf
 │
-└── Assignment 10/          # BSTs, Binary Trees, Sliding Window & Linked Lists
-    ├── Sol_01.py           # Unique Binary Search Trees (DP / Catalan number in O(n^2))
-    ├── Sol_02.py           # Unique Binary Search Trees II (Recursive BST generation)
+├── Assignment 10/          # BSTs, Binary Trees, Sliding Window & Linked Lists
+│   ├── Sol_01.py           # Unique Binary Search Trees (DP / Catalan number in O(n^2))
+│   ├── Sol_02.py           # Unique Binary Search Trees II (Recursive BST generation)
+│   ├── Sol_03.py           # Binary Tree Zigzag Level Order Traversal (BFS with deque)
+│   ├── Sol_04.py           # Construct Binary Tree from Preorder & Inorder Traversal
+│   ├── Sol_05.py           # Defuse the Bomb (Circular array k-neighbor sum)
+│   ├── Sol_06.py           # Minimum Number of K Consecutive Bit Flips (Greedy XOR sliding window)
+│   ├── Sol_07.py           # Rotate Linked List Left by k Places (Circular link & break)
+│   └── Weekly Code 10 - B16__1780487896-67c994ac8862f33c4e764a16.pdf
+│
+└── Assignment 11/          # Graphs, Topological Sort, Multi-Source BFS & Trees
+    ├── Sol_01.py           # Clone Graph (DFS deep copy with visited hash map)
+    ├── Sol_02.py           # Course Schedule (Kahn's BFS topological sort cycle detection)
     ├── Sol_03.py           # Binary Tree Zigzag Level Order Traversal (BFS with deque)
-    ├── Sol_04.py           # Construct Binary Tree from Preorder & Inorder Traversal
-    ├── Sol_05.py           # Defuse the Bomb (Circular array k-neighbor sum)
-    ├── Sol_06.py           # Minimum Number of K Consecutive Bit Flips (Greedy XOR sliding window)
-    ├── Sol_07.py           # Rotate Linked List Left by k Places (Circular link & break)
-    └── Weekly Code 10 - B16__1780487896-67c994ac8862f33c4e764a16.pdf
+    ├── Sol_04.py           # Pacific Atlantic Water Flow (Multi-source reverse BFS)
+    ├── Sol_05.py           # Rotting Oranges (Multi-source BFS grid simulation)
+    └── Coding_challenge_Week_11__1796708290-5ea65d4bfbba7875acb26a15.pdf
 ```
 
 ---
@@ -177,6 +185,12 @@ DSA/
 - **Circular Arrays & Bit Flips (`Assignment 10/Sol_05.py`, `Sol_06.py`)**: Computes circular $k$-neighbor sums for array decryption and finds the minimum $k$-consecutive bit flips using a greedy XOR sliding window in $O(n)$ time.
 - **Linked List Left Rotation (`Assignment 10/Sol_07.py`)**: Rotates a singly linked list left by $k$ places in $O(n)$ time and $O(1)$ space by forming and breaking a cycle.
 
+### 14. Graphs, Topological Sort & Multi-Source BFS
+- **Clone Graph (`Assignment 11/Sol_01.py`)**: Deep-copies an undirected graph using DFS and a visited hash map in $O(V + E)$ time.
+- **Course Schedule (`Assignment 11/Sol_02.py`)**: Detects prerequisite cycles using Kahn's BFS topological sort with indegree tracking.
+- **Zigzag Level Order (`Assignment 11/Sol_03.py`)**: Traverses a binary tree level by level with `deque`, reversing alternate levels.
+- **Multi-Source Grid BFS (`Assignment 11/Sol_04.py`, `Sol_05.py`)**: Computes cells reaching both Pacific and Atlantic oceans via reverse BFS from borders, and simulates rotting oranges in a grid to find minimum elapsed minutes.
+
 ---
 
 ## 🚀 How to Run
@@ -228,4 +242,9 @@ python "DSA/Assignment 09/Sol_07.py"
 python "DSA/Assignment 10/Sol_01.py"
 python "DSA/Assignment 10/Sol_04.py"
 python "DSA/Assignment 10/Sol_06.py"
+
+# Assignment 11
+python "DSA/Assignment 11/Sol_01.py"
+python "DSA/Assignment 11/Sol_02.py"
+python "DSA/Assignment 11/Sol_05.py"
 ```
